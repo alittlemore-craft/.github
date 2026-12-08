@@ -10,7 +10,7 @@
 
 ## About
 
-**alittlemore.craft** is home to our Minecraft Java Edition projects. We develop mods around ideas we want to play with, then bring them together in modpacks. We like it when what you build changes where you can go, and what you find there gives you a reason to build something new.
+**alittlemore.craft** makes Minecraft mods and modpacks that bring building and exploration together. What you build takes you somewhere new. What you find gives you a reason to build again.
 
 ## What we're building
 
