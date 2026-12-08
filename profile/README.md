@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="../attachments/logo-profile.png" alt="ALittleMore Craft pixel-art portal" width="320">
+  <img src="../attachments/logo-profile.png" alt="alittlemore.craft pixel-art portal" width="320">
 </p>
 
 <h1 align="center">A little more to build. A little more to discover.</h1>
@@ -10,7 +10,7 @@
 
 ## About
 
-**ALittleMore Craft** is home to our Minecraft Java Edition projects. We develop mods around ideas we want to play with, then bring them together in modpacks. We like it when what you build changes where you can go, and what you find there gives you a reason to build something new.
+**alittlemore.craft** is home to our Minecraft Java Edition projects. We develop mods around ideas we want to play with, then bring them together in modpacks. We like it when what you build changes where you can go, and what you find there gives you a reason to build something new.
 
 ## What we're building
 
